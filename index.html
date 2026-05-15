@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conociendo las culturas de mi Perú</title>
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Sound (Optional, hidden) -->
+    <!-- <audio id="ambient-audio" loop src="audio/ambient.mp3"></audio> -->
+
+    <!-- Background Elements -->
+    <div id="particles-bg"></div>
+    <div class="smoke-transition hidden" id="smoke"></div>
+
+    <!-- Main Menu View -->
+    <main id="main-view" class="view active">
+        <header class="hero">
+            <h1 class="main-title">Conociendo las culturas<br><span>de mi Perú</span></h1>
+            <p class="subtitle">Explora el legado ancestral a través de sus objetos y artefactos</p>
+        </header>
+
+        <section class="cultures-grid" id="cultures-grid">
+            <!-- Cards injected by JS -->
+        </section>
+    </main>
+
+    <!-- Immersive Culture View -->
+    <section id="immersive-view" class="view hidden">
+        <button id="back-btn" class="back-btn">
+            <span class="arrow">←</span> Volver al menú
+        </button>
+        
+        <div class="culture-content">
+            <h2 id="culture-title" class="culture-title"></h2>
+            
+            <div class="content-layout">
+                <div class="info-panel glass-panel">
+                    <h3>Descripción</h3>
+                    <p id="culture-desc"></p>
+                    
+                    <h3>Contexto Histórico</h3>
+                    <p id="culture-context"></p>
+                    
+                    <h3>Objetos Representativos</h3>
+                    <ul id="culture-objects" class="objects-list"></ul>
+                </div>
+                
+                <div class="gallery-panel">
+                    <div id="culture-gallery" class="gallery-grid">
+                        <!-- Images injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
