@@ -9,11 +9,11 @@ const culturesData = {
             "Pututos de concha"
         ],
         context: "Su principal centro fue Chavín de Huántar. Influyó en muchas culturas posteriores del Perú.",
-        coverImage: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chavin-de-huantar.jpg",
+        coverImage: "http://googleusercontent.com/image_collection/image_retrieval/7063350546776831655_0",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/c/c5/Cabezas_clavas_chavin.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/56/Lanzon_Monolitico_Chavin.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/34/Chavin_pottery.jpg"
+            "http://googleusercontent.com/image_collection/image_retrieval/7063350546776831655_1",
+            "http://googleusercontent.com/image_collection/image_retrieval/7063350546776831655_2",
+            "http://googleusercontent.com/image_collection/image_retrieval/7063350546776831655_3"
         ]
     },
     paracas: {
@@ -26,11 +26,11 @@ const culturesData = {
             "Instrumentos médicos antiguos"
         ],
         context: "Se desarrolló en la costa sur del Perú y es reconocida por sus técnicas funerarias.",
-        coverImage: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Paracas_textil.jpg",
+        coverImage: "http://googleusercontent.com/image_collection/image_retrieval/6721753185577730448_0",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/0/08/Paracas_mantle.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e0/Paracas_skull.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/54/Paracas_ceramic.jpg"
+            "http://googleusercontent.com/image_collection/image_retrieval/6721753185577730448_1",
+            "http://googleusercontent.com/image_collection/image_retrieval/6721753185577730448_2",
+            "http://googleusercontent.com/image_collection/image_retrieval/6721753185577730448_3"
         ]
     },
     nazca: {
@@ -43,11 +43,11 @@ const culturesData = {
             "Figuras de las Líneas de Nazca"
         ],
         context: "Habitaron la costa sur y desarrollaron importantes sistemas hidráulicos.",
-        coverImage: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Nazca_lines.jpg",
+        coverImage: "http://googleusercontent.com/image_collection/image_retrieval/9547757150442073516_0",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/9/96/Nazca_pottery.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nazca_hummingbird.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/72/Nazca_textile.jpg"
+            "http://googleusercontent.com/image_collection/image_retrieval/9547757150442073516_1",
+            "http://googleusercontent.com/image_collection/image_retrieval/9547757150442073516_2",
+            "http://googleusercontent.com/image_collection/image_retrieval/9547757150442073516_3"
         ]
     },
     moche: {
@@ -60,11 +60,11 @@ const culturesData = {
             "Joyas ceremoniales"
         ],
         context: "Construyeron templos como la Huaca del Sol y la Huaca de la Luna.",
-        coverImage: "https://upload.wikimedia.org/wikipedia/commons/0/05/Huaca_del_Sol.jpg",
+        coverImage: "http://googleusercontent.com/image_collection/image_retrieval/4396745155804140559_0",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/5/5f/Moche_portrait_vessel.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/2/21/Moche_mask.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/b/bd/Moche_ceramic.jpg"
+            "http://googleusercontent.com/image_collection/image_retrieval/4396745155804140559_1",
+            "http://googleusercontent.com/image_collection/image_retrieval/4396745155804140559_2",
+            "http://googleusercontent.com/image_collection/image_retrieval/4396745155804140559_3"
         ]
     },
     tiahuanaco: {
@@ -77,11 +77,11 @@ const culturesData = {
             "Esculturas de piedra"
         ],
         context: "Fue uno de los principales centros ceremoniales de los Andes.",
-        coverImage: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Puerta_del_Sol_Tiwanaku.jpg",
+        coverImage: "http://googleusercontent.com/image_collection/image_retrieval/10222153629217199353_0",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/9/9f/Tiwanaku_monolith.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/7/74/Tiwanaku_sculpture.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/6/60/Tiwanaku_ceramic.jpg"
+            "http://googleusercontent.com/image_collection/image_retrieval/10222153629217199353_1",
+            "http://googleusercontent.com/image_collection/image_retrieval/10222153629217199353_2",
+            "http://googleusercontent.com/image_collection/image_retrieval/10222153629217199353_3"
         ]
     },
     wari: {
@@ -94,11 +94,11 @@ const culturesData = {
             "Arquitectura urbana"
         ],
         context: "Expandieron su influencia por gran parte del territorio peruano.",
-        coverImage: "https://upload.wikimedia.org/wikipedia/commons/4/48/Wari_ruins.jpg",
+        coverImage: "http://googleusercontent.com/image_collection/image_retrieval/12939223457237466041_0",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/1/1b/Wari_textile.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/3/3d/Wari_ceramic.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/52/Wari_architecture.jpg"
+            "http://googleusercontent.com/image_collection/image_retrieval/12939223457237466041_1",
+            "http://googleusercontent.com/image_collection/image_retrieval/12939223457237466041_2",
+            "http://googleusercontent.com/image_collection/image_retrieval/12939223457237466041_3"
         ]
     },
     chimu: {
@@ -111,11 +111,11 @@ const culturesData = {
             "Maquetas de Chan Chan"
         ],
         context: "Su capital fue Chan Chan, una de las ciudades de barro más grandes del mundo.",
-        coverImage: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Chan_Chan.jpg",
+        coverImage: "http://googleusercontent.com/image_collection/image_retrieval/3126925913031284214_0",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/7/77/Chimu_black_ceramic.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/4/48/Chimu_gold.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/e/e6/Chimu_art.jpg"
+            "http://googleusercontent.com/image_collection/image_retrieval/3126925913031284214_1",
+            "http://googleusercontent.com/image_collection/image_retrieval/3126925913031284214_2",
+            "http://googleusercontent.com/image_collection/image_retrieval/3126925913031284214_3"
         ]
     },
     inca: {
@@ -128,14 +128,15 @@ const culturesData = {
             "Objetos de oro"
         ],
         context: "Su capital fue Cusco y desarrollaron una extensa red de caminos.",
-        coverImage: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Machu_Picchu.jpg",
+        coverImage: "http://googleusercontent.com/image_collection/image_retrieval/3005422435565102041_0",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/6/6d/Quipu.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/8/89/Inca_ceramic.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/5/5d/Inca_gold.jpg"
+            "http://googleusercontent.com/image_collection/image_retrieval/3005422435565102041_1",
+            "http://googleusercontent.com/image_collection/image_retrieval/3005422435565102041_2",
+            "http://googleusercontent.com/image_collection/image_retrieval/3005422435565102041_3"
         ]
     }
 };
+
 
 document.addEventListener('DOMContentLoaded', () => {
     initParticles();
