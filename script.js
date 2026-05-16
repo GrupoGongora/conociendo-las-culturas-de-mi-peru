@@ -9,11 +9,11 @@ const culturesData = {
             "Pututos de concha"
         ],
         context: "Su principal centro fue Chavín de Huántar. Influyó en muchas culturas posteriores del Perú.",
-        bgImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Arte_chav%C3%ADn.jpg/500px-Arte_chav%C3%ADn.jpg",
+        coverImage: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chavin-de-huantar.jpg",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Arte_chav%C3%ADn.jpg/330px-Arte_chav%C3%ADn.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Paron_Lake.jpg/300px-Paron_Lake.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Incised_Strombus-Shell_Trumpet%2C_400-200_B.C.E%2C_L52.1.jpg/250px-Incised_Strombus-Shell_Trumpet%2C_400-200_B.C.E%2C_L52.1.jpg"
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Cabezas%20clavas%20chavin.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/56/Lanzon_Monolitico_Chavin.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/3/34/Chavin_pottery.jpg"
         ]
     },
     paracas: {
@@ -26,11 +26,11 @@ const culturesData = {
             "Instrumentos médicos antiguos"
         ],
         context: "Se desarrolló en la costa sur del Perú y es reconocida por sus técnicas funerarias.",
-        bgImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Paracas_Textile.jpg/500px-Paracas_Textile.jpg",
+        coverImage: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Paracas_textil.jpg",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/ParacasSkullsIcaMuseum.jpg/250px-ParacasSkullsIcaMuseum.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Paracas_Textile.jpg/250px-Paracas_Textile.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/ParacasMap.svg/250px-ParacasMap.svg.png"
+            "https://upload.wikimedia.org/wikipedia/commons/0/08/Paracas_mantle.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/e/e0/Paracas_skull.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/54/Paracas_ceramic.jpg"
         ]
     },
     nazca: {
@@ -43,11 +43,11 @@ const culturesData = {
             "Figuras de las Líneas de Nazca"
         ],
         context: "Habitaron la costa sur y desarrollaron importantes sistemas hidráulicos.",
-        bgImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/N%C3%A1horn%C3%AD_plo%C5%A1ina_Nasca_-_panoramio_%282%29.jpg/800px-N%C3%A1horn%C3%AD_plo%C5%A1ina_Nasca_-_panoramio_%282%29.jpg",
+        coverImage: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Nazca_lines.jpg",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Ande_centrali%2C_costa_del_sud%2C_nasca%2C_figura_femminile%2C_ceramica%2C_100_ac-650_dc_ca.jpg/250px-Ande_centrali%2C_costa_del_sud%2C_nasca%2C_figura_femminile%2C_ceramica%2C_100_ac-650_dc_ca.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/N%C3%A1horn%C3%AD_plo%C5%A1ina_Nasca_-_panoramio_%282%29.jpg/500px-N%C3%A1horn%C3%AD_plo%C5%A1ina_Nasca_-_panoramio_%282%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NazcaMap.svg/250px-NazcaMap.svg.png"
+            "https://upload.wikimedia.org/wikipedia/commons/9/96/Nazca_pottery.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nazca_hummingbird.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/7/72/Nazca_textile.jpg"
         ]
     },
     moche: {
@@ -60,11 +60,11 @@ const culturesData = {
             "Joyas ceremoniales"
         ],
         context: "Construyeron templos como la Huaca del Sol y la Huaca de la Luna.",
-        bgImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Senor_de_Sipan.jpg/500px-Senor_de_Sipan.jpg",
+        coverImage: "https://upload.wikimedia.org/wikipedia/commons/0/05/Huaca_del_Sol.jpg",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Senor_de_Sipan.jpg/250px-Senor_de_Sipan.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Huaco_retrato_mochica.jpg/250px-Huaco_retrato_mochica.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Huaca_del_Sol_y_la_Luna.jpg/250px-Huaca_del_Sol_y_la_Luna.jpg"
+            "https://upload.wikimedia.org/wikipedia/commons/5/5f/Moche_portrait_vessel.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/2/21/Moche_mask.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/b/bd/Moche_ceramic.jpg"
         ]
     },
     tiahuanaco: {
@@ -77,11 +77,11 @@ const culturesData = {
             "Esculturas de piedra"
         ],
         context: "Fue uno de los principales centros ceremoniales de los Andes.",
-        bgImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Zonnepoort_tiwanaku.jpg/800px-Zonnepoort_tiwanaku.jpg",
+        coverImage: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Puerta_del_Sol_Tiwanaku.jpg",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Zonnepoort_tiwanaku.jpg/330px-Zonnepoort_tiwanaku.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Monolito_Ponce.jpg/250px-Monolito_Ponce.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Bolivia_adm_location_map.svg/250px-Bolivia_adm_location_map.svg.png"
+            "https://upload.wikimedia.org/wikipedia/commons/9/9f/Tiwanaku_monolith.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/7/74/Tiwanaku_sculpture.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/6/60/Tiwanaku_ceramic.jpg"
         ]
     },
     wari: {
@@ -94,11 +94,11 @@ const culturesData = {
             "Arquitectura urbana"
         ],
         context: "Expandieron su influencia por gran parte del territorio peruano.",
-        bgImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Huari_-_Head_Pot_with_Painted_Design_-_Walters_482849.jpg/500px-Huari_-_Head_Pot_with_Painted_Design_-_Walters_482849.jpg",
+        coverImage: "https://upload.wikimedia.org/wikipedia/commons/4/48/Wari_ruins.jpg",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Huari_-_Head_Pot_with_Painted_Design_-_Walters_482849.jpg/250px-Huari_-_Head_Pot_with_Painted_Design_-_Walters_482849.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Huari_pottery_01.png/250px-Huari_pottery_01.png",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Map_of_Wari_in_Peru.svg/250px-Map_of_Wari_in_Peru.svg.png"
+            "https://upload.wikimedia.org/wikipedia/commons/1/1b/Wari_textile.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/3/3d/Wari_ceramic.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/52/Wari_architecture.jpg"
         ]
     },
     chimu: {
@@ -111,11 +111,11 @@ const culturesData = {
             "Maquetas de Chan Chan"
         ],
         context: "Su capital fue Chan Chan, una de las ciudades de barro más grandes del mundo.",
-        bgImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Photomontage_Chimu_Culture.jpg/500px-Photomontage_Chimu_Culture.jpg",
+        coverImage: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Chan_Chan.jpg",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Photomontage_Chimu_Culture.jpg/250px-Photomontage_Chimu_Culture.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Tumi_de_Illimo.jpg/250px-Tumi_de_Illimo.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Chan_Chan_-_Perú.jpg/250px-Chan_Chan_-_Per%C3%BA.jpg"
+            "https://upload.wikimedia.org/wikipedia/commons/7/77/Chimu_black_ceramic.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/4/48/Chimu_gold.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/e/e6/Chimu_art.jpg"
         ]
     },
     inca: {
@@ -128,11 +128,11 @@ const culturesData = {
             "Objetos de oro"
         ],
         context: "Su capital fue Cusco y desarrollaron una extensa red de caminos.",
-        bgImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Peru_Machu_Picchu_Sunrise_2.jpg/800px-Peru_Machu_Picchu_Sunrise_2.jpg",
+        coverImage: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Machu_Picchu.jpg",
         images: [
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Peru_Machu_Picchu_Sunrise_2.jpg/250px-Peru_Machu_Picchu_Sunrise_2.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Banner_of_the_Inca_Empire.svg/250px-Banner_of_the_Inca_Empire.svg.png",
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Inca_Quipu.jpg/250px-Inca_Quipu.jpg"
+            "https://upload.wikimedia.org/wikipedia/commons/6/6d/Quipu.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/8/89/Inca_ceramic.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/5d/Inca_gold.jpg"
         ]
     }
 };
@@ -153,9 +153,8 @@ function renderMenu() {
         card.className = 'culture-card';
         card.dataset.culture = key;
         
-        // Use Wikipedia images for the background
         card.innerHTML = `
-            <div class="card-bg" style="background-image: url('${culture.bgImage}');"></div>
+            <div class="card-bg" style="background-image: url('${culture.coverImage}');"></div>
             <h2 class="card-title">${culture.name}</h2>
         `;
         
@@ -256,9 +255,10 @@ function populateImmersiveData(data) {
     // Gallery
     const gallery = document.getElementById('culture-gallery');
     gallery.innerHTML = '';
-    data.images.forEach(imgSrc => {
+    data.images.forEach((imgSrc, index) => {
         const wrapper = document.createElement('div');
-        wrapper.className = 'gallery-img-wrapper';
+        wrapper.className = 'gallery-img-wrapper fade-in-zoom';
+        wrapper.style.animationDelay = `${index * 0.15}s`;
         wrapper.innerHTML = `<img src="${imgSrc}" alt="Artefacto ${data.name}" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\\'http://www.w3.org/2000/svg\\' width=\\'200\\' height=\\'200\\'><rect width=\\'200\\' height=\\'200\\' fill=\\'%23333\\'/><text x=\\'50%\\' y=\\'50%\\' fill=\\'%23888\\' font-family=\\'sans-serif\\' font-size=\\'14\\' text-anchor=\\'middle\\' dominant-baseline=\\'middle\\'>Imagen Pendiente</text></svg>'">`;
         gallery.appendChild(wrapper);
     });
