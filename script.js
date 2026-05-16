@@ -11,7 +11,7 @@ const culturesData = {
         context: "Su principal centro fue Chavín de Huántar. Influyó en muchas culturas posteriores del Perú.",
         coverImage: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chavin-de-huantar.jpg",
         images: [
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Cabezas%20clavas%20chavin.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/c/c5/Cabezas_clavas_chavin.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/5/56/Lanzon_Monolitico_Chavin.jpg",
             "https://upload.wikimedia.org/wikipedia/commons/3/34/Chavin_pottery.jpg"
         ]
@@ -259,7 +259,16 @@ function populateImmersiveData(data) {
         const wrapper = document.createElement('div');
         wrapper.className = 'gallery-img-wrapper fade-in-zoom';
         wrapper.style.animationDelay = `${index * 0.15}s`;
-        wrapper.innerHTML = `<img src="${imgSrc}" alt="Artefacto ${data.name}" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\\'http://www.w3.org/2000/svg\\' width=\\'200\\' height=\\'200\\'><rect width=\\'200\\' height=\\'200\\' fill=\\'%23333\\'/><text x=\\'50%\\' y=\\'50%\\' fill=\\'%23888\\' font-family=\\'sans-serif\\' font-size=\\'14\\' text-anchor=\\'middle\\' dominant-baseline=\\'middle\\'>Imagen Pendiente</text></svg>'">`;
+        
+        const img = document.createElement('img');
+        img.src = imgSrc;
+        img.alt = `Artefacto ${data.name}`;
+        img.onerror = function() {
+            this.onerror = null; // Prevent infinite loop if default also fails
+            this.src = 'img/default.jpg';
+        };
+        
+        wrapper.appendChild(img);
         gallery.appendChild(wrapper);
     });
 }

@@ -1,12 +1,11 @@
 :root {
-    --bg-dark: #0f1115;
-    --text-light: #f4f4f5;
-    --gold: #d4af37;
-    --copper: #b87333;
-    --earth: #5c4033;
-    --glass-bg: rgba(255, 255, 255, 0.05);
-    --glass-border: rgba(255, 255, 255, 0.1);
-    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    --bg-main: #f8f4ec;
+    --text-dark: #5c4630;
+    --text-medium: #8b6f47;
+    --accent: #d6c2a1;
+    --glass-bg: #ffffffcc;
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --glass-shadow: 0 8px 32px 0 rgba(139, 111, 71, 0.15);
     --font-heading: 'Outfit', sans-serif;
     --font-title: 'Cinzel', serif;
     --font-body: 'Inter', sans-serif;
@@ -20,8 +19,8 @@
 }
 
 body {
-    background-color: var(--bg-dark);
-    color: var(--text-light);
+    background: linear-gradient(135deg, #f8f4ec, #efe4d1, #fdfaf4);
+    color: var(--text-dark);
     font-family: var(--font-body);
     overflow-x: hidden;
     min-height: 100vh;
@@ -35,13 +34,12 @@ body {
     width: 100%;
     height: 100%;
     z-index: -2;
-    background: radial-gradient(circle at center, #1a1c23 0%, #0f1115 100%);
     pointer-events: none;
 }
 
 .particle {
     position: absolute;
-    background: rgba(212, 175, 55, 0.3);
+    background: rgba(139, 111, 71, 0.15);
     border-radius: 50%;
     animation: float 15s infinite linear;
     pointer-events: none;
@@ -61,7 +59,7 @@ h1, h2, h3 {
 
 h3 {
     font-family: var(--font-heading);
-    color: var(--gold);
+    color: var(--text-medium);
     margin-bottom: 0.5rem;
     font-size: 1.2rem;
     letter-spacing: 1px;
@@ -72,7 +70,7 @@ p {
     line-height: 1.6;
     margin-bottom: 1.5rem;
     font-size: 1rem;
-    color: #cbd5e1;
+    color: var(--text-dark);
 }
 
 /* Views Management */
@@ -113,18 +111,19 @@ p {
     text-transform: uppercase;
     letter-spacing: 2px;
     margin-bottom: 1rem;
-    text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    color: var(--text-dark);
+    text-shadow: 0 4px 10px rgba(139, 111, 71, 0.15);
 }
 
 .main-title span {
-    color: var(--gold);
+    color: var(--text-medium);
     font-size: 0.8em;
 }
 
 .subtitle {
     font-family: var(--font-body);
     font-size: 1.2rem;
-    color: #a1a1aa;
+    color: var(--text-medium);
     max-width: 600px;
     margin: 0 auto;
 }
@@ -159,7 +158,7 @@ p {
     content: '';
     position: absolute;
     top: 0; left: 0; right: 0; bottom: 0;
-    background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%);
+    background: linear-gradient(to top, rgba(248, 244, 236, 0.95) 0%, rgba(248, 244, 236, 0.3) 50%, rgba(255, 255, 255, 0) 100%);
     z-index: 1;
     transition: var(--transition-smooth);
 }
@@ -171,22 +170,20 @@ p {
     background-position: center;
     transition: transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
     z-index: 0;
-    filter: grayscale(30%) brightness(0.8);
 }
 
 .culture-card:hover {
     transform: translateY(-10px) scale(1.02);
-    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.2);
-    border-color: rgba(212, 175, 55, 0.4);
+    box-shadow: 0 15px 40px rgba(139, 111, 71, 0.25);
+    border-color: rgba(255, 255, 255, 0.8);
 }
 
 .culture-card:hover .card-bg {
     transform: scale(1.1);
-    filter: grayscale(0%) brightness(1);
 }
 
 .culture-card:hover::before {
-    background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.4) 60%, rgba(0,0,0,0.1) 100%);
+    background: linear-gradient(to top, rgba(248, 244, 236, 1) 0%, rgba(248, 244, 236, 0.6) 60%, rgba(255, 255, 255, 0.1) 100%);
 }
 
 .card-title {
@@ -195,31 +192,31 @@ p {
     font-family: var(--font-title);
     font-size: 2rem;
     font-weight: 700;
-    color: white;
+    color: var(--text-dark);
     letter-spacing: 2px;
     text-transform: uppercase;
-    text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+    text-shadow: 0 2px 4px rgba(255, 255, 255, 0.8);
     transition: var(--transition-smooth);
 }
 
 .culture-card:hover .card-title {
-    color: var(--gold);
+    color: var(--text-medium);
     transform: translateY(-5px);
 }
 
-/* Smoke Transition */
+/* Smoke Transition (Now White Clouds) */
 .smoke-transition {
     position: fixed;
     top: 0; left: 0; width: 100%; height: 100%;
-    background: radial-gradient(circle, transparent 20%, #000 120%);
-    background-color: rgba(0, 0, 0, 0);
+    background: radial-gradient(circle, transparent 20%, var(--bg-main) 120%);
+    background-color: rgba(248, 244, 236, 0);
     z-index: 1000;
     pointer-events: none;
     transition: background-color 0.8s ease, backdrop-filter 0.8s ease;
 }
 
 .smoke-transition.active {
-    background-color: rgba(0, 0, 0, 0.95);
+    background-color: rgba(248, 244, 236, 0.95);
     backdrop-filter: blur(10px);
 }
 
@@ -242,12 +239,13 @@ p {
 
 .back-btn {
     align-self: flex-start;
-    background: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    color: white;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    color: var(--text-dark);
     padding: 0.8rem 1.5rem;
     border-radius: 30px;
     font-family: var(--font-heading);
+    font-weight: 600;
     font-size: 1rem;
     cursor: pointer;
     display: flex;
@@ -257,13 +255,14 @@ p {
     margin-bottom: 2rem;
     backdrop-filter: blur(10px);
     z-index: 10;
+    box-shadow: var(--glass-shadow);
 }
 
 .back-btn:hover {
-    background: rgba(212, 175, 55, 0.2);
-    border-color: var(--gold);
-    color: var(--gold);
+    background: var(--accent);
+    color: var(--text-dark);
     transform: translateX(-5px);
+    border-color: transparent;
 }
 
 .arrow {
@@ -283,12 +282,12 @@ p {
 .culture-title {
     font-family: var(--font-title);
     font-size: clamp(3rem, 6vw, 5rem);
-    color: var(--gold);
+    color: var(--text-dark);
     text-transform: uppercase;
     text-align: center;
     margin-bottom: 3rem;
     letter-spacing: 4px;
-    text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    text-shadow: 0 5px 15px rgba(255, 255, 255, 0.6);
 }
 
 .content-layout {
@@ -318,7 +317,7 @@ p {
     padding-left: 1.5rem;
     margin-bottom: 0.8rem;
     font-size: 1.05rem;
-    color: #e2e8f0;
+    color: var(--text-dark);
 }
 
 .objects-list li::before {
@@ -326,7 +325,7 @@ p {
     position: absolute;
     left: 0;
     top: 2px;
-    color: var(--copper);
+    color: var(--text-medium);
     font-size: 0.9rem;
 }
 
@@ -353,7 +352,7 @@ p {
     overflow: hidden;
     aspect-ratio: 1;
     border: 1px solid var(--glass-border);
-    background: rgba(0,0,0,0.3);
+    background: rgba(255, 255, 255, 0.6);
     box-shadow: var(--glass-shadow);
 }
 
